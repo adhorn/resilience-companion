@@ -15,13 +15,13 @@
     "@orr/shared": "*",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^13.0.3",
-    "drizzle-orm": "^0.45.3",
+    "drizzle-orm": "^0.45.4",
     "hono": "^4.13.18",
-    "jose": "^6.2.12",
-    "nanoid": "^6.0.1",
+    "jose": "^6.2.14",
+    "nanoid": "^6.0.2",
     "openai": "^6.49.0",
     "pg": "^8.23.1",
-    "zod": "^4.6.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/bcryptjs": "^3.0.0",
